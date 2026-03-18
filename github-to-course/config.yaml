@@ -1,0 +1,12 @@
+repo_url: "/home/ruosong/DeepResearchCourse/AgenticPatterns/awesome-agentic-patterns"
+output_language: "zh"
+target_level: "mixed"
+course_style: "tutorial"
+lessons_count: "auto"
+include_code: true
+include_exercises: true
+include_quizzes: true
+include_real_cases: true
+lesson_duration: "30-45min"
+output_format: "markdown"
+output_dir: "/home/ruosong/DeepResearchCourse/AgenticPatterns/course-output"
